@@ -13,22 +13,19 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
    ```bash
    cd cypress-course
 1. Install the required dependencies:
-
-```Bash
-npm install
+   ```Bash
+   npm install
 
 ### Execution Instructions
 Execute the automated test suite using either of the following methods:
 
 1. Interactive Mode (Headed / Test Runner)
-To open the interactive Cypress Test Runner interface where you can pick and run individual specs visually:
-
-```Bash
-npx cypress open
+   To open the interactive Cypress Test Runner interface where you can pick and run individual specs visually:
+   ```Bash
+   npx cypress open
 
 2. Headless Mode (CLI Execution)
-To run all automated test specs sequentially right inside your terminal:
-
-```Bash
-npx cypress run
+   To run all automated test specs sequentially right inside your terminal:
+   ```Bash
+   npx cypress run
 
