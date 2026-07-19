@@ -1,0 +1,12 @@
+{
+  "user": {
+    "email": "testernatanyahu27@gmail.com",
+    "password": "Password123!",
+    "name": "Natanyahu"
+  },
+  "note": {
+    "title": "Cypress Automation Note",
+    "description": "Learning how to build a strong POM structures with Cypress.",
+    "category": "Work"
+  }
+}
