@@ -45,5 +45,5 @@ Execute the automated test suite using either of the following methods:
 Tests use a pre-registered test account defined in `cypress/fixtures/testData.json`. 
 
 If running against a fresh environment, update this file with valid credentials for an account that already exists on the target site.
-````
+
 
