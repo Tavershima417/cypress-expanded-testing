@@ -1,20 +1,19 @@
 import LoginPage from '../../pages/LoginPage';
+import ProfilePage from '../../pages/ProfilePage';
+import testData from '../../fixtures/testData.json';
 
-describe('POM Test: User Login Flow', () => {
-beforeEach(() => {
-  // Go directly to the login panel path
-  cy.visit('https://practice.expandtesting.com/notes/app/login');
-  
-  // Guardrail: wait until the email input field is fully mounted
-  cy.get('[data-testid="login-email"]', { timeout: 10000 }).should('be.visible');
+describe('Login Flow - POM Mode', () => {
+  it('should log in and verify the correct email is prefilled on the profile page', () => {
+    cy.intercept('GET', '**/users/profile').as('getProfile');
 
-  cy.fixture('testData').then((data) => {
-    cy.wrap(data).as('testData');
-  });
-});
+    LoginPage.visit();
+    LoginPage.login(testData.validUser.email, testData.validUser.password);
 
-it('should successfully log in and verify profile details via POM', function () {
-    LoginPage.login(this.testData.user.email, this.testData.user.password);
-    LoginPage.verifyLoginSuccess();
+    cy.url().should('include', '/notes/app');
+
+    ProfilePage.visit();
+    cy.wait('@getProfile');
+
+    ProfilePage.emailInput.should('have.value', testData.validUser.email);
   });
 });

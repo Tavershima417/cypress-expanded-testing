@@ -13,8 +13,8 @@ beforeEach(() => {
 
   it('should log in and successfully create a new note', function () {
     // Log in first
-    cy.get('[data-testid="login-email"]').type(this.testData.user.email);
-    cy.get('[data-testid="login-password"]').type(this.testData.user.password);
+    cy.get('[data-testid="login-email"]').type(this.testData.validUser.email);
+    cy.get('[data-testid="login-password"]').type(this.testData.validUser.password);
     cy.get('[data-testid="login-submit"]').click();
 
     // Create Note

@@ -15,7 +15,7 @@ beforeEach(() => {
 });
 
   it('should log in and successfully create a new note via POM', function () {
-    LoginPage.login(this.testData.user.email, this.testData.user.password);
+    LoginPage.login(this.testData.validUser.email, this.testData.validUser.password);
     
     NotesPage.createNote(
       this.testData.note.category,
