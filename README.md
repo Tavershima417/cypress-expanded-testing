@@ -44,7 +44,7 @@ Execute the automated test suite using either of the following methods:
 ## Test Data Notes
 Tests use a pre-registered test account defined in `cypress/fixtures/testData.json`. 
 
-If running against a fresh environment, update this file with valid credentials for an account that already exists or create one with the link belowon.
+If running against a fresh environment, update this file with valid credentials for an account that already exists or create one with the link below.
 ```bash
 (https://practice.expandtesting.com/notes/app/login)
 
